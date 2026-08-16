@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACS HSC 27 — Academic Cycle</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+    :root{
+        --primary:#635bff;
+        --primary2:#8b5cf6;
+        --ink:#111827;
+        --muted:#667085;
+        --line:#e8eaf0;
+        --bg:#f6f7fb;
+        --card:#fff;
+        --success:#16a34a;
+        --warning:#f59e0b;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+        min-height:100vh;
+        background:
+          radial-gradient(circle at 10% 0%, rgba(99,91,255,.14), transparent 30%),
+          radial-gradient(circle at 90% 10%, rgba(139,92,246,.12), transparent 28%),
+          var(--bg);
+        color:var(--ink);
+        font-family:"Hind Siliguri",system-ui,sans-serif;
+    }
+    .wrap{max-width:1100px;margin:auto;padding:34px 20px 60px}
+    .hero{
+        position:relative;overflow:hidden;border-radius:28px;
+        padding:42px 42px 38px;color:white;
+        background:linear-gradient(135deg,#4f46e5,#7c3aed 65%,#9333ea);
+        box-shadow:0 24px 60px rgba(79,70,229,.22);
+    }
+    .hero:before,.hero:after{
+        content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.09);
+    }
+    .hero:before{width:280px;height:280px;right:-90px;top:-130px}
+    .hero:after{width:180px;height:180px;right:170px;bottom:-120px}
+    .badge{
+        display:inline-flex;align-items:center;gap:8px;padding:7px 12px;
+        border:1px solid rgba(255,255,255,.2);border-radius:999px;
+        background:rgba(255,255,255,.12);font:700 12px "Plus Jakarta Sans",sans-serif;
+        letter-spacing:.4px;
+    }
+    h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:18px 0 12px;font-weight:700}
+    .hero p{max-width:760px;font-size:18px;line-height:1.8;color:rgba(255,255,255,.9)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+    .stat{padding:17px 18px;border-radius:17px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.13)}
+    .stat b{display:block;font:800 23px "Plus Jakarta Sans";margin-bottom:4px}
+    .stat span{font-size:13px;color:rgba(255,255,255,.78)}
+    .grid{display:grid;grid-template-columns:1fr 1.35fr;gap:22px;margin-top:22px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:27px;box-shadow:0 12px 35px rgba(16,24,40,.05)}
+    .card h2{font-size:22px;margin-bottom:18px}
+    .info{display:grid;gap:11px}
+    .row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid #f0f1f5}
+    .row:last-child{border-bottom:0}
+    .label{color:var(--muted);font-size:14px}.value{font-weight:700;text-align:right}
+    .fee{font:800 25px "Plus Jakarta Sans";color:var(--primary)}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px}
+    table{width:100%;border-collapse:collapse;min-width:540px}
+    th,td{padding:13px 15px;text-align:left;border-bottom:1px solid #eef0f4;font-size:14px}
+    th{background:#f8f8fc;font-weight:700;color:#4b5563}
+    tr:last-child td{border-bottom:0}
+    .ok{color:var(--success);font-weight:700}.soon{color:var(--warning);font-weight:700}.missing{color:#98a2b3}
+    .cta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:25px 28px;border-radius:22px;background:#111827;color:white}
+    .cta h3{font-size:22px;margin-bottom:4px}.cta p{color:#aeb6c5;font-size:14px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:13px;background:white;color:#111827;text-decoration:none;font-weight:800;white-space:nowrap;transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+    footer{text-align:center;color:#8a93a3;font-size:13px;margin-top:25px}
+    @media(max-width:780px){
+        .hero{padding:30px 24px}.stats{grid-template-columns:1fr}
+        .grid{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}
+    }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+    <section class="hero">
+        <span class="badge">ACS • HSC 27 ACADEMIC CYCLE</span>
+        <h1>SSC শেষ করে HSC শুরু—<br>সঠিক প্রস্তুতিই এগিয়ে রাখবে</h1>
+        <p>
+            SSC ও HSC-এর মধ্যবর্তী সময়টা জীবনের সবচেয়ে গুরুত্বপূর্ণ একাডেমিক ট্রানজিশন।
+            ACS-এর Academic Cycle-এর ধারাবাহিকতায় HSC 27 ব্যাচের শিক্ষার্থীদের জন্য প্রস্তুত এই সাইকেল।
+        </p>
+
+        <div class="stats">
+            <div class="stat"><b>1 Lakh+</b><span>২০২৩–২০২৬ ব্যাচে মোট শিক্ষার্থী</span></div>
+            <div class="stat"><b>51,825</b><span>Total Enrolled</span></div>
+            <div class="stat"><b>2027</b><span>HSC Academic Journey</span></div>
+        </div>
+    </section>
+
+    <div class="grid">
+        <section class="card">
+            <h2>Student Overview</h2>
+            <div class="info">
+                <div class="row"><span class="label">Program</span><span class="value">ACS HSC 27</span></div>
+                <div class="row"><span class="label">Academic Cycle</span><span class="value">Cycle-03</span></div>
+                <div class="row"><span class="label">Student ID</span><span class="value">2027HSC0033895</span></div>
+                <div class="row"><span class="label">Payment Method</span><span class="value">bKash</span></div>
+                <div class="row"><span class="label">Cycle Fee</span><span class="fee">৳4,000 / Cycle</span></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Payment History</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Month</th><th>Payment Details</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Jan/26</strong></td><td>Not Found</td><td class="missing">Not Found</td></tr>
+                        <tr><td><strong>Feb/26</strong></td><td>Not Found</td><td class="missing">Not Found</td></tr>
+                        <tr><td><strong>Mar/26</strong></td><td>Not Found</td><td class="missing">Not Found</td></tr>
+                        <tr><td><strong>Apr/26</strong></td><td>Not Found</td><td class="missing">Not Found</td></tr>
+                        <tr><td><strong>May/26</strong></td><td>Not Found</td><td class="missing">Not Found</td></tr>
+                        <tr><td><strong>Jun/26</strong></td><td>2027HSC0033895, Cycle-01 / Lazy22, I3249Y2JPA</td><td class="ok">Paid</td></tr>
+                        <tr><td><strong>Jul/26</strong></td><td>2027HSC0033895, Cycle-02 / Lazy22, MQ9KW8S3PB</td><td class="ok">Paid</td></tr>
+                        <tr><td><strong>Aug/26</strong></td><td>2027HSC0033895, Cycle-03 / Lazy22, 75UJQ2AW7N</td><td class="ok">Paid</td></tr>
+                        <tr><td><strong>Sep/26</strong></td><td>Coming Soon…</td><td class="soon">Coming Soon</td></tr>
+                        <tr><td><strong>Oct/26</strong></td><td>Coming Soon…</td><td class="soon">Coming Soon</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <section class="cta">
+        <div>
+            <h3>HSC 27 Journey শুরু করুন</h3>
+            <p>Academic Cycle-এর সাথে আপনার প্রস্তুতি আরও গুছিয়ে নিন।</p>
+        </div>
+        <a class="btn" href="#">Enroll Now →</a>
+    </section>
+
+    <footer>© 2026 ACS • HSC 27 Academic Cycle</footer>
+</div>
+</body>
+</html>
